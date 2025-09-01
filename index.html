@@ -5,36 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coach Hudson | Gym Instructor</title>
 
-  <!-- Font Awesome CDN (for icons) -->
+  <!-- Font Awesome 6 -->
   <link 
-    rel="stylesheet" 
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
-    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1B7+b5U4x3vQj1Y9c5xjMZ6OwJKnFh/4CkCmZ5Q0XQ9N6guxZ5jwWmvMRd/9Pcv0jQ==" 
-    crossorigin="anonymous" 
-    referrerpolicy="no-referrer"
-  />
+  rel="stylesheet" 
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+  integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+  crossorigin="anonymous" 
+  referrerpolicy="no-referrer" 
+/>
 
+
+  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" href="gympic1.jpg" />
 </head>
-
 <body>
-
-<header>
-  <nav class="navbar">
-     <div class="logo">Coach Hudson</div>
-     <div class="menu-toggle" id="menu-toggle">☰</div>
-     <ul class="nav-links" id="nav-links">
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Coach Hudson</div>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <ul class="nav-links" id="nav-links">
         <li><a href="#hero">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#contact">Contact</a></li>
-     </ul>
-  </nav>
-</header>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- Hero Section -->
+  <!-- ===== HERO ===== -->
   <section class="hero" id="hero">
     <div class="overlay"></div>
     <div class="content">
@@ -46,7 +47,7 @@
     </div>
   </section>
 
-  <!-- About Section -->
+  <!-- ===== ABOUT ===== -->
   <section class="about-section" id="about">
     <div class="about-container">
       <div class="about-text">
@@ -56,124 +57,108 @@
         <p>Let’s work together to build strength, confidence, and long-lasting results.</p>
       </div>
       <div class="about-cards">
-        <div class="card">
-          <h3>4+</h3>
-          <p>Years Coaching</p>
-        </div>
-        <div class="card">
-          <h3>300+</h3>
-          <p>Clients Trained</p>
-        </div>
-        <div class="card">
-          <h3>ACE-CPT</h3>
-          <p>Certified Trainer</p>
-        </div>
-        <div class="card">
-          <h3>98%</h3>
-          <p>Client Satisfaction</p>
-        </div>
+        <div class="card"><h3>4+</h3><p>Years Coaching</p></div>
+        <div class="card"><h3>300+</h3><p>Clients Trained</p></div>
+        <div class="card"><h3>ACE-CPT</h3><p>Certified Trainer</p></div>
+        <div class="card"><h3>98%</h3><p>Client Satisfaction</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Services Section -->
-<section class="services-section" id="services">
-  <h2>Programs & Services</h2>
-  <div class="services-container">
-    <div class="service-card">
-      <i class="fas fa-dumbbell service-icon"></i>
-      <h3>Personal Training</h3>
-      <p>Tailored one-on-one sessions to meet your fitness goals with constant motivation and professional guidance.</p>
-    </div>
-    <div class="service-card">
-      <i class="fas fa-users service-icon"></i>
-      <h3>Group Classes</h3>
-      <p>High-energy group workouts including HIIT, bootcamps, and strength training — all levels welcome.</p>
-    </div>
-    <div class="service-card">
-      <i class="fas fa-apple-alt service-icon"></i>
-      <h3>Nutrition Plans</h3>
-      <p>Customized meal and nutrition planning to support your workout and lifestyle for long-term success.</p>
-    </div>
-  </div>
-</section>
-
-  <!-- Testimonials Section -->
-<section class="testimonials-section" id="testimonials">
-  <h2>What Clients Say</h2>
-  <div class="testimonials-container">
-    <div class="testimonial">
-      <p>"Coach Hudson transformed my life. I feel stronger, healthier, and more confident!"</p>
-      <div class="stars">
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
+  <!-- ===== SERVICES ===== -->
+  <section class="services-section" id="services">
+    <h2>Programs & Services</h2>
+    <div class="services-container">
+      <div class="service-card">
+        <i class="fas fa-dumbbell service-icon"></i>
+        <h3>Personal Training</h3>
+        <p>Tailored one-on-one sessions to meet your fitness goals with constant motivation and professional guidance.</p>
       </div>
-      <h4>- Sarah W.</h4>
-    </div>
-    <div class="testimonial">
-      <p>"His sessions are always challenging yet fun. He pushes you without pressure."</p>
-      <div class="stars">
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star-half-alt"></i>
+      <div class="service-card">
+        <i class="fas fa-users service-icon"></i>
+        <h3>Group Classes</h3>
+        <p>High-energy group workouts including HIIT, bootcamps, and strength training — all levels welcome.</p>
       </div>
-      <h4>- James K.</h4>
-    </div>
-    <div class="testimonial">
-      <p>"The personalized nutrition advice was a game-changer. I’ve lost 8kgs in 2 months!"</p>
-      <div class="stars">
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
+      <div class="service-card">
+        <i class="fas fa-apple-whole service-icon"></i> <!-- fixed icon name -->
+        <h3>Nutrition Plans</h3>
+        <p>Customized meal and nutrition planning to support your workout and lifestyle for long-term success.</p>
       </div>
-      <h4>- Lisa M.</h4>
     </div>
-  </div>
-</section>
+  </section>
 
-  <!-- Contact Section -->
-<section class="contact-modern" id="contact">
-  <h2>Ready to Transform?</h2>
-  <p class="contact-subtext">Take the first step towards your fitness goals. Let’s connect and start your transformation journey today!</p>
-  
-  <div class="contact-grid">
-    <a href="https://wa.me/254799377514" target="_blank" class="contact-box">
-      <i class="fab fa-whatsapp"></i>
-      <h4>WhatsApp</h4>
-      <p>+254 799 377 514</p>
-    </a>
-    <a href="tel:+254799377514" class="contact-box">
-      <i class="fas fa-phone-alt"></i>
-      <h4>Call Me</h4>
-      <p>+254 799 377 514</p>
-    </a>
-    <a href="https://www.instagram.com/hudson_trainerr?utm_source=qr&igsh=am1xejBjaWRxMTN2" target="_blank" class="contact-box">
-      <i class="fab fa-instagram"></i>
-      <h4>Instagram</h4>
-      <p>@hudson_trainerr</p>
-    </a>
-    <a href="https://www.facebook.com/shady.hudson.5" target="_blank" class="contact-box">
-      <i class="fab fa-facebook"></i>
-      <h4>Facebook</h4>
-      <p>Shady Hudson</p>
-    </a>
-    <a href="https://www.tiktok.com/@kings..11?_t=ZM-8yW3sByB43q&_r=1" target="_blank" class="contact-box">
-      <i class="fab fa-tiktok"></i>
-      <h4>TikTok</h4>
-      <p>@kings..11</p>
-    </a>
-  </div>
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section" id="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonials-container">
+      <div class="testimonial">
+        <p>"Coach Hudson transformed my life. I feel stronger, healthier, and more confident!"</p>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <h4>- Sarah W.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"His sessions are always challenging yet fun. He pushes you without pressure."</p>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i> <!-- fixed -->
+        </div>
+        <h4>- James K.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"The personalized nutrition advice was a game-changer. I’ve lost 8kgs in 2 months!"</p>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <h4>- Lisa M.</h4>
+      </div>
+    </div>
+  </section>
 
-  <a href="https://wa.me/254799377514" class="cta-button-large">📅 Book Your Free Consultation</a>
-</section>
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-modern" id="contact">
+    <h2>Ready to Transform?</h2>
+    <p class="contact-subtext">Take the first step towards your fitness goals. Let’s connect and start your transformation journey today!</p>
+    
+    <div class="contact-grid">
+      <a href="https://wa.me/254799377514" target="_blank" class="contact-box">
+        <i class="fa-brands fa-whatsapp"></i>
+        <h4>WhatsApp</h4>
+        <p>+254 799 377 514</p>
+      </a>
+      <a href="tel:+254799377514" class="contact-box">
+        <i class="fa-solid fa-phone-volume"></i>
+        <h4>Call Me</h4>
+        <p>+254 799 377 514</p>
+      </a>
+      <a href="https://www.instagram.com/hudson_trainerr" target="_blank" class="contact-box">
+        <i class="fa-brands fa-instagram"></i>
+        <h4>Instagram</h4>
+        <p>@hudson_trainerr</p>
+      </a>
+      <a href="https://www.facebook.com/shady.hudson.5" target="_blank" class="contact-box">
+        <i class="fa-brands fa-facebook"></i>
+        <h4>Facebook</h4>
+        <p>Shady Hudson</p>
+      </a>
+      <a href="https://www.tiktok.com/@kings..11" target="_blank" class="contact-box">
+        <i class="fa-brands fa-tiktok"></i>
+        <h4>TikTok</h4>
+        <p>@kings..11</p>
+      </a>
+    </div>
 
+    <a href="https://wa.me/254799377514" class="cta-button-large">📅 Book Your Free Consultation</a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Coach Hudson. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
   <script src="script.js"></script>
 </body>
 </html>
