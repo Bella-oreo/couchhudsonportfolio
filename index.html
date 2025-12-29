@@ -7,13 +7,12 @@
 
   <!-- Font Awesome 6 -->
   <link 
-  rel="stylesheet" 
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
-  integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
-  crossorigin="anonymous" 
-  referrerpolicy="no-referrer" 
-/>
-
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" 
+  />
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
@@ -23,8 +22,13 @@
   <!-- ===== HEADER ===== -->
   <header>
     <nav class="navbar">
-      <div class="logo">Coach Hudson</div>
-      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <a href="#hero" class="logo">Coach Hudson</a>
+
+      <!-- Mobile toggle button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="#hero">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -34,6 +38,9 @@
       </ul>
     </nav>
   </header>
+
+  <!-- Overlay for mobile menu -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
 
   <!-- ===== HERO ===== -->
   <section class="hero" id="hero">
@@ -80,7 +87,7 @@
         <p>High-energy group workouts including HIIT, bootcamps, and strength training — all levels welcome.</p>
       </div>
       <div class="service-card">
-        <i class="fas fa-apple-whole service-icon"></i> <!-- fixed icon name -->
+        <i class="fas fa-apple-whole service-icon"></i>
         <h3>Nutrition Plans</h3>
         <p>Customized meal and nutrition planning to support your workout and lifestyle for long-term success.</p>
       </div>
@@ -101,7 +108,7 @@
       <div class="testimonial">
         <p>"His sessions are always challenging yet fun. He pushes you without pressure."</p>
         <div class="stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i> <!-- fixed -->
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
         </div>
         <h4>- James K.</h4>
       </div>
